@@ -67,14 +67,14 @@ export const ActivitySchema = BaseSchema.extend({
 
 /* eslint-enable no-unused-vars */
 export const ActivityLog = BaseSchema.exten({
-    date: z.number(),
+    date: z.number(), // the day/date when the activity started
     activity: z.string(),
     category: z.string(), // calis, dmbl, bnch, dbbnch
     daily_goal: z.number(),
     goal_units: z.string(), // count, seconds, minutes
     set_description: z.string(), // description rep/rep/rep <- set
     logged_count: z.number(),
-    logged_minutes: z.number(),
+    logged_minutes: z.number(), // minutes after start date
     notes: z.string(),
 });
 ```
