@@ -75,6 +75,8 @@ export const ActivityLog = BaseSchema.exten({
     set_description: z.string(), // description rep/rep/rep <- set
     logged_count: z.number(),
     logged_minutes: z.number(), // minutes after start date
+    level: z.number(),  // easy -> hard = 1..5 (0..4)
+    form: z.number(),  // good -> bad = 1..5 (0..4)
     notes: z.string(),
 });
 ```
